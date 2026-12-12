@@ -11,7 +11,7 @@
 
 - 💬 Ask me about **Student Projects**
 
-- 📫 How to reach me **fazzelrolamachdaviqia123@gmail.co,**
+- 📫 How to reach me **fazzelrolamachdaviqia123@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
